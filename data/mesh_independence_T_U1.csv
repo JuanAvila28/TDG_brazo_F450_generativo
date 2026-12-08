@@ -1,0 +1,7 @@
+arm,requested_size_mm,elements,nodes,volume_mm3,h_mm,uy_axis_mm,vm_peak_MPa,vm_lattice_node_MPa,worst_aspect,worst_jacobian,solver_file
+Original,1.5,904681,,39091.13,0.351,5.492,21.815,n.a.,124,3.48,Solver_Arm_T_U1_m1.5.txt
+Original,2,1073067,,39091.13,0.332,5.51225,22.007,n.a.,35.9,3.75,Solver_Arm_T_U1_m2.0.txt
+Original,1,1295822,,39091.13,0.311,5.4985,21.871,n.a.,88.7,3.98,Solver_Arm_T_U1_m1.0.txt
+Generativo,1.5,181036,298670,30370.18,0.552,0.6705,21.697,1.846,24.2,3.67,Solver_T_U1_m1.5.txt
+Generativo,1,368908,,30370.18,0.435,0.673,20.294,1.854,15.6,4.96,Solver_T_U1_m1.0.txt
+Generativo,2,493952,780454,30370.18,0.395,0.6745,43.316,1.819,19.3,3.43,Solver_T_U1_m2.0b.txt
