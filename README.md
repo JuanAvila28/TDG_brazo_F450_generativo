@@ -82,4 +82,4 @@ Brazo del marco DJI F450 tomado del modelo *F450 Quadcopter Drone Frame* de Grab
 
 ## 7. Uso de inteligencia artificial
 
-Se usó un asistente de IA (Claude, Anthropic) para guiar los pasos en Fusion, organizar los datos y redactar documentación. Todas las simulaciones fueron ejecutadas por el autor en Autodesk Fusion; cada valor reportado proviene de un informe o captura de Fusion incluido en este repositorio.
+Se usó un asistente de IA (Claude, Anthropic) para guiar algunos pasos en Fusion, organizar los datos y redactar documentación. Todas las simulaciones fueron ejecutadas por el autor en Autodesk Fusion; cada valor reportado proviene de un informe o captura de Fusion incluido en este repositorio.
