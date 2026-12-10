@@ -60,9 +60,10 @@ Hallazgos:
 | `data/Registro_datos_Fusion_TDG.xlsx` | Registro maestro con fórmulas (matriz, comparación, malla, viga, lista de figuras) |
 | `figures/` | Figuras de resultados (PNG y PDF) |
 | `figures/fusion/` | Capturas de Fusion: mapas de $U_y$, $U_x$ (T+, U3), Von Mises (U3, escala 0–15 MPa), montaje U3, restricciones U1/U2 y cargas |
-| `reports/independencia_malla/` | Informes HTML de Fusion y datos del solucionador (elementos, calidad de malla) |
-| `reports/campana_U3/` | Informes HTML de Fusion de los 8 estudios U3 (reacciones, máximos, configuración) |
-| `models/` | Geometrías STEP/STL de ambos brazos, placas y archivos .f3d de Fusion con todos los estudios |
+| [Release v1.0](https://github.com/JuanAvila28/TDG_brazo_F450_generativo/releases/tag/v1.0) → `informes_independencia_malla.zip` | Informes HTML de Fusion y datos del solucionador (elementos, calidad de malla) |
+| [Release v1.0](https://github.com/JuanAvila28/TDG_brazo_F450_generativo/releases/tag/v1.0) → `informes_campana_U3.zip` | Informes HTML de Fusion de los 8 estudios U3 (reacciones, máximos, configuración) |
+| `models/` | Geometrías STEP/STL de ambos brazos |
+| [Release v1.0](https://github.com/JuanAvila28/TDG_brazo_F450_generativo/releases/tag/v1.0) → `.f3d` y `Arm_U3_brazo_y_placas.step` | Archivos de Fusion con todos los estudios y ensamble U3 (brazo + placas) |
 | `manuscript/` | Manuscrito del artículo (versión de trabajo) |
 | `scripts/build_tables_figures.py` | Regenera las tablas CSV y las figuras a partir del registro |
 
